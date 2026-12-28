@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Editors and local tooling
+.vscode/
+.idea/
+.claude/
+*.swp
+
+# Misc
+*.log
+node_modules/
